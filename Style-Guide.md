@@ -1,4 +1,3 @@
-# Style Guide
 The purpose of this guide is to set standards for document creation so that there is uniformity between files. There are several advantages of this:
 1. Produce higher quality and consistent data for both internal and external customers.
 1. Speed up on-boarding for new hires.
@@ -13,8 +12,8 @@ The purpose of this guide is to set standards for document creation so that ther
   * [Parts](#parts)
   * [Assemblies](#assemblies)
 
-## Drawings
-### Dimensioning
+# Drawings
+## Dimensioning
 
 [ASME Y14.5-2009](https://www.asme.org/products/codes-standards/y145-2009-dimensioning-and-tolerancing) is the overarching guideline for all AvaSure GD&T practices.
 
@@ -30,13 +29,13 @@ Reference dimensions are used for:
   * Non-orthogonal angles.
   * Any additional dimension required for manufacturing.
 
-### Center marks
-### Notes
-### Details
+## Center marks
+## Notes
+## Details
   * 
   * 
   * 
   * 
   * 
-## Parts
-## Assemblies
+# Parts
+# Assemblies
