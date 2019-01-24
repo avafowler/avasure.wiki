@@ -5,13 +5,13 @@ The purpose of this guide is to set standards for document creation so that ther
 1. Reduce time it takes to start working on documents created by someone else.
 1. Create documents that can have automated tasks consistently executed.
 
-  * [Drawings](https://github.com/avafowler/avasure/wiki/Style-Guide/#drawings)
-    * [Dimensioning](https://github.com/avafowler/avasure/wiki/Style-Guide/#dimensioning)
-    * [Center marks](https://github.com/avafowler/avasure/wiki/Style-Guide/#center-marks)
-    * [Notes](https://github.com/avafowler/avasure/wiki/Style-Guide/#notes)
-    * [Details](https://github.com/avafowler/avasure/wiki/Style-Guide/#details)
-  * [Parts](https://github.com/avafowler/avasure/wiki/Style-Guide/#parts)
-  * [Assemblies](https://github.com/avafowler/avasure/wiki/Style-Guide/#assemblies)
+  * [Drawings](#drawings)
+    * [Dimensioning](#dimensioning)
+    * [Center marks](#center-marks)
+    * [Notes](#notes)
+    * [Details](#details)
+  * [Parts](#parts)
+  * [Assemblies](#assemblies)
 
 ## Drawings
 ### Dimensioning
