@@ -14,22 +14,27 @@ The purpose of this guide is to set standards for best practices of document cre
 
 # Drawings
 ## Dimensioning
-
 [ASME Y14.5-2009](https://www.asme.org/products/codes-standards/y145-2009-dimensioning-and-tolerancing) is the overarching guideline for all AvaSure GD&T practices.
 
 For a basic rundown of GD&T symbols, refer to the [GD&T Basics website](https://www.gdandtbasics.com/gdt-symbols/) or download and take a look at this [cheat sheet](https://github.com/avafowler/avasure/blob/master/GD%26T%20Wall%20Chart.pdf).
 
 For simple parts, it may be sufficient to use linear or ordinate dimensions with a tolerance. The most common tolerances to use are either basic, symmetric, or limit. A basic tolerance references the symmetric tolerance specified in the title block.
 
-Inspection dimensions are used for:
-  * Interface areas.
-  * Clearance areas.
-
-Reference dimensions are used for:
+Additionally, reference dimensions are used for convenience and are informational only. They should never be used to govern production product geometry. Reference dimensions are used for:
   * Overall dimensions.
   * Flange lengths.
   * Non-orthogonal angles.
   * Any additional dimension required for manufacturing.
+
+For more complex parts it is recommended to use GD&T datum and profile callouts.
+
+## Datums
+Datums must be either a planar or circular surface or, if needed, a point in the model. Curved surfaces and edges should not be used. A datum
+
+## Profile
+Inspection dimensions are used for:
+  * Interface areas.
+  * Clearance areas.
 
 ## Center marks
 ## Notes
