@@ -20,6 +20,13 @@ For a basic rundown of GD&T symbols, refer to the [GD&T Basics website](https://
 
 For simple parts, it may be sufficient to use linear or ordinate dimensions with a tolerance. The most common tolerances to use are either basic, symmetric, or limit. A basic tolerance references the symmetric tolerance specified in the title block.
 
+![alt text](https://github.com/avafowler/avasure/raw/master/images/linear%20-%20basic.png "Linear basic dimension")
+![alt text](https://github.com/avafowler/avasure/raw/master/images/linear%20-%20limit.png "Linear limit dimension")
+![alt text](https://github.com/avafowler/avasure/raw/master/images/linear%20-%20symmetric.png "Linear symmetric dimension")
+![alt text](https://github.com/avafowler/avasure/raw/master/images/ordinate%20-%20basic.png "Ordinate basic dimension")
+![alt text](https://github.com/avafowler/avasure/raw/master/images/ordinate%20-%20limit.png "Ordinate limit dimension")
+![alt text](https://github.com/avafowler/avasure/raw/master/images/ordinate%20-%20symmetric.png "Ordinate symmetric dimension")
+
 Additionally, reference dimensions are used for convenience and are informational only. They should never be used to govern production product geometry. Reference dimensions are used for:
   * Overall dimensions.
   * Flange lengths.
