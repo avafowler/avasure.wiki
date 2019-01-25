@@ -1,4 +1,4 @@
-The purpose of this guide is to set standards for document creation so that there is uniformity between files. There are several advantages of this:
+The purpose of this guide is to set standards for best practices of document creation so that there is uniformity between files. There are several advantages of this:
 1. Produce higher quality and consistent data for both internal and external customers.
 1. Speed up on-boarding for new hires.
 1. Reduce time it takes to start working on documents created by someone else.
