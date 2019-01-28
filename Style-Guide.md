@@ -29,7 +29,7 @@ For simple parts, it may be sufficient to use linear or ordinate dimensions with
 ![alt text](https://github.com/avafowler/avasure/raw/master/images/linear%20-%20limit.png "Linear limit dimension")
 ![alt text](https://github.com/avafowler/avasure/raw/master/images/ordinate%20-%20limit.png "Ordinate limit dimension")
 
-Additionally, reference dimensions are used for convenience and are informational only. They should never be used to govern production product geometry. Reference dimensions are used for:
+Additionally, reference dimensions are used for convenience and are informational only. They should never be used to govern production product geometry. They are denoted by `()`. Do not manually edit the dimension to have parentheses, use the Solidworks reference toggle after selecting the dimension. Reference dimensions are used for:
   * Overall dimensions.
   * Flange lengths.
   * Non-orthogonal angles.
