@@ -1,7 +1,0 @@
-  * [Drawings](#drawings)
-    * [Dimensioning](#dimensioning)
-    * [Center marks](#center-marks)
-    * [Notes](#notes)
-    * [Details](#details)
-  * [Parts](#parts)
-  * [Assemblies](#assemblies)
