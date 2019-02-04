@@ -38,7 +38,11 @@ Additionally, reference dimensions are used for convenience and are informationa
 For more complex parts it is recommended to use GD&T datum and profile callouts.
 
 ## Datums
-Datums must be either a planar or circular surface or, if needed, a point in the model. Curved surfaces and edges should not be used. A datum
+Datums must be either a planar or circular surface or, if needed, a point in the model. Curved surfaces and edges cannot be used.
+
+Datums should be arranged so that they constrain all 6 degrees of movement. This usually requires three separate datums.
+
+In general, try to order datums by importance starting from `A`. Determine importance by how a part fits into an assembly. Planes and axes that interact with other parts are typically good candidates for a datum. Also consider how the placement would work out in the real world. When a part is being measured, will it be able to sit in a fixture of these datums?
 
 ## Profile
 Inspection dimensions are used for:
