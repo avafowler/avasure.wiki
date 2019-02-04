@@ -28,6 +28,13 @@ Primary units are inch, pounds, and seconds. Default number of digits are below:
 
 Default font is 8pt Century Gothic.
 
+Unless there is a specific need to use a different size, use drawing size B.
+
+## Layout
+The first page of a drawing should include a revision block in the upper-right corner and notes in the lower-left corner. For part drawings, a design/configuration table goes in the upper-left corner. For assembly drawings, a bill of material table goes in the upper-left corner.
+
+Add basic orthographic views to the first page; typically front, top, right, and isometric. Use these views to create section, auxiliary, or detail views. If the part has any moderate complexity, these subsequent views should be moved to the second page. There is no need to fit everything on one page so give the drawing room and do not clutter the first page with dimensioning details for multi-page drawings. Overall reference dimensions can go on page 1 views.
+
 ## Dimensioning
 For a basic rundown of GD&T symbols, refer to the [GD&T Basics website](https://www.gdandtbasics.com/gdt-symbols/) or download and take a look at this [cheat sheet](https://github.com/avafowler/avasure/blob/master/pdfs/GD%26T%20Wall%20Chart.pdf).
 
