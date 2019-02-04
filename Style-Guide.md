@@ -12,6 +12,8 @@ The purpose of this guide is to set standards for best practices of document cre
   * [Parts](#parts)
   * [Assemblies](#assemblies)
 
+The first step to keeping documents consistent is to make sure to use AvaSure templates. Make sure you are using the correct template **before** you create a new document.
+
 # Drawings
 ## Dimensioning
 [ASME Y14.5-2009](https://www.asme.org/products/codes-standards/y145-2009-dimensioning-and-tolerancing) is the overarching guideline for all AvaSure GD&T practices.
@@ -35,7 +37,7 @@ Additionally, reference dimensions are used for convenience and are informationa
   * Non-orthogonal angles.
   * Any additional dimension required for manufacturing.
 
-For more complex parts it is recommended to use GD&T datum and profile callouts.
+For more complex parts it is recommended to use GD&T datums and profile callouts.
 
 ## Datums
 Datums must be either a planar or circular surface or, if needed, a point in the model. Curved surfaces and edges cannot be used.
@@ -45,9 +47,9 @@ Datums should be arranged so that they constrain all 6 degrees of movement. This
 In general, try to order datums by importance starting from `A`. Determine importance by how a part fits into an assembly. Planes and axes that interact with other parts are typically good candidates for a datum. Also consider how the placement would work out in the real world. When a part is being measured, will it be able to sit in a fixture of these datums?
 
 ## Profile
-Inspection dimensions are used for:
-  * Interface areas.
-  * Clearance areas.
+Profile callouts are the preferred GD&T element in drawings.
+
+Ideally, profiles are called out in a section views. Less preferable would be a view normal to the profile. Avoid profile callouts on surfaces not normal to the view if possible.
 
 ## Center marks
 ## Notes
