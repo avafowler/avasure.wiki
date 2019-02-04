@@ -51,6 +51,23 @@ Profile callouts are the preferred GD&T element in drawings.
 
 Ideally, profiles are called out in a section views. Less preferable would be a view normal to the profile. Avoid profile callouts on surfaces not normal to the view if possible.
 
+## Tolerances
+Here are some tolerances to start off with. Make sure to check what the supplier's capabilities are before kicking off tooling.
+
+|Process                |Base Tolerance |Additional Tolerance/Inch |
+|-----------------------|---------------|--------------------------|
+|Die Cast (Standard)    |±0.010"        |±0.001"                   |
+|Die Cast (Precision)   |±0.002"        |±0.001"                   |
+|Injection Molded       |±0.006"        |±0.002"                   |
+|Thermoformed           |±0.015"        |±0.001"                   |
+|Thermoformed (Trimmed) |±0.015"        |±0.000"                   |
+|Thermoformed (Holes)   |±0.005"        |±0.000"                   |
+|Machined/CNC           |±0.005"        |±0.000"                   |
+|Sheet Metal Formed     |±0.020"        |±0.000"                   |
+|Sheet Metal Blanked    |±0.005"        |±0.000"                   |
+
+Check the PDFs directory for additional design guides.
+
 ## Center marks
 ## Notes
 ## Details
