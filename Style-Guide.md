@@ -16,7 +16,7 @@ The purpose of this guide is to set standards for best practices of document cre
 ## Dimensioning
 [ASME Y14.5-2009](https://www.asme.org/products/codes-standards/y145-2009-dimensioning-and-tolerancing) is the overarching guideline for all AvaSure GD&T practices.
 
-For a basic rundown of GD&T symbols, refer to the [GD&T Basics website](https://www.gdandtbasics.com/gdt-symbols/) or download and take a look at this [cheat sheet](https://github.com/avafowler/avasure/pdfs/blob/master/GD%26T%20Wall%20Chart.pdf).
+For a basic rundown of GD&T symbols, refer to the [GD&T Basics website](https://www.gdandtbasics.com/gdt-symbols/) or download and take a look at this [cheat sheet](https://github.com/avafowler/avasure/blob/master/pdfs/GD%26T%20Wall%20Chart.pdf).
 
 For simple parts, it may be sufficient to use linear or ordinate dimensions with a tolerance. The most common tolerances to use are either basic, symmetric, or limit. A basic tolerance references the symmetric tolerance specified in the title block.
 
