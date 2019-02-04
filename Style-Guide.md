@@ -51,7 +51,7 @@ Profile callouts are the preferred GD&T element in drawings.
 
 Ideally, profiles are called out in a section views. Less preferable would be a view normal to the profile. Avoid profile callouts on surfaces not normal to the view if possible.
 
-Remember that a tolerance of ±0.010" would be represented by 0.020 in the reference frame.
+Remember that a tolerance of ±0.010" would be represented by 0.020" in the reference frame.
 
 ## Tolerances
 Here are some tolerances to start off with. Make sure to check what the supplier's capabilities are before kicking off tooling.
