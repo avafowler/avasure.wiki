@@ -12,7 +12,7 @@ The purpose of this guide is to set standards for best practices of document cre
   * [Parts](#parts)
   * [Assemblies](#assemblies)
 
-The first step to keeping documents consistent is to make sure to use AvaSure templates. Make sure you are using the correct template **before** you create a new document.
+The first step to keeping documents consistent is to use AvaSure templates. Make sure you are using the correct template **before** you create a new document.
 
 # Drawings
 ## Dimensioning
