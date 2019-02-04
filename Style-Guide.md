@@ -68,7 +68,7 @@ Here are some tolerances to start off with. Make sure to check what the supplier
 |Sheet Metal Formed     |±0.020"        |±0.000"                   |
 |Sheet Metal Blanked    |±0.005"        |±0.000"                   |
 
-Check the PDFs directory for additional design guides.
+Check the [PDFs](https://github.com/avafowler/avasure/tree/master/pdfs) directory for additional design guides.
 
 ## Center marks
 ## Notes
