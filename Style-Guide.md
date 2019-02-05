@@ -4,13 +4,13 @@ The purpose of this guide is to set standards for best practices of document cre
 1. Reduce time it takes to start working on documents created by someone else.
 1. Create documents that can have automated tasks consistently executed.
 
-  * [Drawings](#drawings)
-    * [Dimensioning](#dimensioning)
-    * [Center marks](#center-marks)
-    * [Notes](#notes)
-    * [Details](#details)
-  * [Parts](#parts)
-  * [Assemblies](#assemblies)
+* [Drawings](#drawings)
+  * [Dimensioning](#dimensioning)
+  * [Center marks](#center-marks)
+  * [Notes](#notes)
+  * [Details](#details)
+* [Parts](#parts)
+* [Assemblies](#assemblies)
 
 The first step to keeping documents consistent is to use AvaSure templates. Make sure you are using the correct template **before** you create a new document.
 
@@ -64,6 +64,13 @@ Avoid setting view scales individually. Preferred scale settings in order: `Use 
 ## Dimensioning
 For a basic rundown of GD&T symbols, refer to the [GD&T Basics website](https://www.gdandtbasics.com/gdt-symbols/) or download and take a look at this [cheat sheet](https://github.com/avafowler/avasure/blob/master/pdfs/GD%26T%20Wall%20Chart.pdf).
 
+The purpose of AvaSure drawings is **not** to create a document that can recreate a part. The purpose is to act as a contract with a supplier. Suppliers manufacture a part based on model data. The drawing is the inspection document used to determine if the part is acceptable or not. AvaSure drawings are more contracts than blueprints.
+
+General areas that require dimensioning are:
+* Interface areas
+* Clearance areas
+* Visually important surfaces
+
 For simple parts, it may be sufficient to use linear or ordinate dimensions with a tolerance. The most common tolerances to use are either basic, symmetric, or limit. A basic tolerance references the symmetric tolerance specified in the title block.
 
 ![alt text](https://github.com/avafowler/avasure/raw/master/images/linear%20-%20basic.png "Linear basic dimension")
@@ -98,6 +105,8 @@ Ideally, profiles are called out in a section views. Less preferable would be a 
 Remember that a tolerance of ±0.010" would be represented by 0.020" in the reference frame.
 
 ## Tolerances
+All non-reference dimensions require a tolerance.
+
 Here are some tolerances to start off with. Make sure to check what the supplier's capabilities are before kicking off tooling.
 
 |Process                |Base Tolerance |Additional Tolerance/Inch |
