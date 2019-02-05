@@ -53,6 +53,14 @@ There is no need to fit everything on one page so give the drawing room and do n
   * Surface quality trimetric view
   * Tool surfaces trimetric view
 
+## Views
+Avoid setting view scales individually. Preferred scale settings in order: `Use parent scale` > `Use sheet scale` > `Use custom scale`
+
+### Model
+### Section
+### Auxiliary
+### Detail
+
 ## Dimensioning
 For a basic rundown of GD&T symbols, refer to the [GD&T Basics website](https://www.gdandtbasics.com/gdt-symbols/) or download and take a look at this [cheat sheet](https://github.com/avafowler/avasure/blob/master/pdfs/GD%26T%20Wall%20Chart.pdf).
 
@@ -108,11 +116,5 @@ Check the [PDFs](https://github.com/avafowler/avasure/tree/master/pdfs) director
 
 ## Center marks
 ## Notes
-## Details
-  * 
-  * 
-  * 
-  * 
-  * 
 # Parts
 # Assemblies
