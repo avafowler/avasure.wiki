@@ -167,7 +167,11 @@ Numbering format is with periods. Do not show periods with borders.
 Notes that have a callout balloon in the drawing should have a square border size 0.167in.
 
 ## Balloons
+For note callouts use a square balloon sized .167in with a bent leader.
 
+For item number callouts use a circular balloon sized .167in with a straight leader.
+
+In assemblies with a bill of material table, try using `Auto Balloon` or `Magnetic Line` to space the balloons evenly.
 
 # Parts
 # Assemblies
