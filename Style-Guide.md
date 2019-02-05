@@ -155,12 +155,12 @@ Check the [PDFs](https://github.com/avafowler/avasure/tree/master/pdfs) director
 All drawing notes belong in the note block on sheet one. If a note needs a leader to indicate an area, use a numbered square balloon corresponding to that note number.
 
 Note section headers are unnumbered and underlined. Add blank line space between sections.
-`Paragraph spacing` 0.1in
+* `Paragraph spacing` 0.1in
 
 Notes are number listed starting at 1. New sections do not restart numbering.
-`Line spacing` 0.05in
-`Indent` 5
-`Indent increment` 0
+* `Line spacing` 0.05in
+* `Indent` 5
+* `Indent increment` 0
 
 Numbering format is with periods. Do not show periods with borders.
 
