@@ -155,10 +155,10 @@ Check the [PDFs](https://github.com/avafowler/avasure/tree/master/pdfs) director
 All drawing notes belong in the note block on sheet one. If a note needs a leader to indicate an area, use a numbered square balloon corresponding to that note number.
 
 Note section headers are unnumbered and underlined. Add blank line space between sections.
-* `Paragraph spacing` 0.1in
+* `Paragraph spacing` 0.1"
 
 Notes are number listed starting at 1. New sections do not restart numbering.
-* `Line spacing` 0.05in
+* `Line spacing` 0.05"
 * `Indent` 5
 * `Indent increment` 0
 
@@ -167,9 +167,9 @@ Numbering format is with periods. Do not show periods with borders.
 Notes that have a callout balloon in the drawing should have a square border size 0.167in.
 
 ## Balloons
-For note callouts use a square balloon sized .167in with a bent leader.
+For note callouts use a square balloon sized .167" with a bent leader.
 
-For item number callouts use a circular balloon sized .167in with a straight leader.
+For item number callouts use a circular balloon sized .167" with a straight leader.
 
 In assemblies with a bill of material table, try using `Auto Balloon` or `Magnetic Line` to space the balloons evenly.
 
