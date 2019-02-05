@@ -55,6 +55,8 @@ There is no need to fit everything on one page so give the drawing room and do n
   * Surface quality trimetric view
   * Tool surfaces trimetric view
 
+![alt text](https://github.com/avafowler/avasure/raw/master/images/drawing%20layout.png "Typical drawing layout")
+
 ## Views
 Avoid setting view scales individually. Preferred scale settings in order: `Use parent scale` > `Use sheet scale` > `Use custom scale`. If view scale differs from the sheet scale, include view scale in view label.
 
