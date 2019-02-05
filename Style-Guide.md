@@ -5,10 +5,17 @@ The purpose of this guide is to set standards for best practices of document cre
 1. Create documents that can have automated tasks consistently executed.
 
 * [Drawings](#drawings)
+  * [Layout](#layout)
+  * [Views](#views)
+    * [Section](#section)
+	* [Auxiliary](#auxiliary)
+	* [Detail](#detail)
   * [Dimensioning](#dimensioning)
-  * [Center marks](#center-marks)
+  * [Datums](#datums)
+  * [Profile](#profile)
+  * [Tolerances](#tolerances)
   * [Notes](#notes)
-  * [Details](#details)
+  * [Balloons](#balloons)
 * [Parts](#parts)
 * [Assemblies](#assemblies)
 
