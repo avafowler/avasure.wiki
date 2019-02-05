@@ -31,6 +31,8 @@ Default font is 8pt Century Gothic.
 Unless there is a specific need to use a different size, use drawing size B.
 
 ## Layout
+Orient main views to match orientation in top level assembly.
+
 There is no need to fit everything on one page so give the drawing room and do not clutter the first page with dimensioning details for multi-page drawings. Typical layout is as follows:
 
 * Sheet 1 (Main)
@@ -54,12 +56,38 @@ There is no need to fit everything on one page so give the drawing room and do n
   * Tool surfaces trimetric view
 
 ## Views
-Avoid setting view scales individually. Preferred scale settings in order: `Use parent scale` > `Use sheet scale` > `Use custom scale`
+Avoid setting view scales individually. Preferred scale settings in order: `Use parent scale` > `Use sheet scale` > `Use custom scale`. If view scale differs from the sheet scale, include view scale in view label.
 
-### Model
+If view is rotated, include a rotation angle and direction in view label.
+
+Display style as `Hidden Lines Removed` and `High Quality`.
+
+Unless there is a reason otherwise, use the finish configuration of a part for drawing views.
+
+Use the Hardware Hidden display state for sheet metal with fastener hardware. Sheet metal trimetric views use the default display state to call out hardware.
+
+Any non-standard view must have a view label.
+
 ### Section
+Use the `Slice section` view option for sections that will have profile callouts.
+
+Do not use the `Emphasize outline` view option.
+
+The `Partial section` view option can be useful in specific situations. Only use if needed.
+
+The section line type is a dashed line style at 0.0098" thickness.
+
 ### Auxiliary
+Views can be rotated by right clicking > `Align Drawing View` > `Horizontal to Sheet (Counter)Clockwise`.
+
+The auxiliary line type is a chain line style at 0.0098" thickness.
+
 ### Detail
+Detail views are rectangular with the `With Leader` and `Profile` style.
+
+The `Jagged outline` option should be turned on with the `Shape Intensity` set to whatever looks the best.
+
+The detail line type is a solid line style at 0.0071" thickness.
 
 ## Dimensioning
 For a basic rundown of GD&T symbols, refer to the [GD&T Basics website](https://www.gdandtbasics.com/gdt-symbols/) or download and take a look at this [cheat sheet](https://github.com/avafowler/avasure/blob/master/pdfs/GD%26T%20Wall%20Chart.pdf).
