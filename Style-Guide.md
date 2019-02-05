@@ -35,7 +35,7 @@ The first page of a drawing should include a revision block in the upper-right c
 
 Add basic orthographic views to the first page; typically front, top, right, and trimetric. Use these views to create section, auxiliary, or detail views. If the part has any moderate complexity, these subsequent views should be moved to the second page. There is no need to fit everything on one page so give the drawing room and do not clutter the first page with dimensioning details for multi-page drawings. Overall reference dimensions can go on page 1 views.
 
-* Sheet 1
+* Sheet 1 (Main Sheet)
   * Front view
   * Side view
   * Top view
@@ -45,15 +45,15 @@ Add basic orthographic views to the first page; typically front, top, right, and
   * Notes
   * Bill of material
   * Overall reference dimensions
-* Sheet 2+
+* Sheet 2+ (Detail Sheets)
   * Section views
   * Auxiliary views
   * Detail views
   * Dimensional and profile tolerancing
-* Final Sheet
-  * Finish trimetric view
+* Last Sheet (Finish Sheet)
+  * Surface finish trimetric view
   * Surface quality trimetric view
-  * Tool surface trimetric view
+  * Tool surfaces trimetric view
 
 ## Dimensioning
 For a basic rundown of GD&T symbols, refer to the [GD&T Basics website](https://www.gdandtbasics.com/gdt-symbols/) or download and take a look at this [cheat sheet](https://github.com/avafowler/avasure/blob/master/pdfs/GD%26T%20Wall%20Chart.pdf).
