@@ -31,26 +31,24 @@ Default font is 8pt Century Gothic.
 Unless there is a specific need to use a different size, use drawing size B.
 
 ## Layout
-The first page of a drawing should include a revision block in the upper-right corner and notes in the lower-left corner. For part drawings, a design/configuration table goes in the upper-left corner. For assembly drawings, a bill of material table goes in the upper-left corner.
+There is no need to fit everything on one page so give the drawing room and do not clutter the first page with dimensioning details for multi-page drawings. Typical layout is as follows:
 
-Add basic orthographic views to the first page; typically front, top, right, and trimetric. Use these views to create section, auxiliary, or detail views. If the part has any moderate complexity, these subsequent views should be moved to the second page. There is no need to fit everything on one page so give the drawing room and do not clutter the first page with dimensioning details for multi-page drawings. Overall reference dimensions can go on page 1 views.
-
-* Sheet 1 (Main Sheet)
+* Sheet 1 (Main)
   * Front view
   * Side view
   * Top view
   * Trimetric view
-  * Revision table
-  * Design/configuration table
-  * Notes
-  * Bill of material
+  * Revision table (upper-right corner)
+  * Design/configuration table (upper-left corner)
+  * Notes (lower-left corner)
+  * Bill of material (assemblies only, upper-left corner)
   * Overall reference dimensions
-* Sheet 2+ (Detail Sheets)
+* Sheet 2+ (Details)
   * Section views
   * Auxiliary views
   * Detail views
   * Dimensional and profile tolerancing
-* Last Sheet (Finish Sheet)
+* Last Sheet (Finish)
   * Surface finish trimetric view
   * Surface quality trimetric view
   * Tool surfaces trimetric view
