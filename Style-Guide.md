@@ -2,7 +2,7 @@ The purpose of this guide is to set standards for best practices of document cre
 1. Produce higher quality and consistent data for both internal and external customers.
 1. Speed up on-boarding for new hires.
 1. Reduce time it takes to start working on documents created by someone else.
-1. Create documents that can have automated tasks consistently executed.
+1. Create uniform documents so that automated tasks can be executed against them.
 
 The first step to keeping documents consistent is to use AvaSure templates. Make sure you are using the correct template **before** you create a new document.
 
@@ -180,6 +180,8 @@ Notes are number listed starting at 1. New sections do not restart numbering.
 Numbering format is with periods. Do not show periods with borders.
 
 Notes that have a callout balloon in the drawing should have a square border size 0.167in.
+
+Try to keep notes to a single column. If the sheet layout requires it, a second column can be used however this is not preferred.
 
 ## Balloons
 For note callouts use a square balloon sized .167" with a bent leader.
