@@ -186,7 +186,7 @@ Notes that have a callout balloon in the drawing should have a square border siz
 Try to keep notes to a single column. If the sheet layout requires it, a second column can be used however this is not preferred.
 
 ## Balloons
-For note callouts use a square balloon sized .167" with a bent leader.
+For note callouts use a square balloon sized .167" with a bent leader. In sheet metal drawings, the appropriate view for hardware (PEM, etc.) callouts is the isometric or trimetric view. This is typically the only view with the hardware visible and able to be seen in the correct orientation. Normal views show the hardware in ambiguous positions.
 
 For item number callouts use a circular balloon sized .167" with a straight leader.
 
