@@ -131,6 +131,8 @@ Additionally, reference dimensions are used for convenience and are informationa
 
 Do not dimension to centerlines or construction sketches.
 
+Avoid dimensioning in views not normal to the feature dimensioned.
+
 For more complex parts it is recommended to use GD&T datums and profile callouts.
 
 ## Datums
