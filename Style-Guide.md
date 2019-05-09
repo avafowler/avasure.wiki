@@ -109,6 +109,8 @@ General areas that require dimensioning are:
 * Clearance areas
 * Visually important surfaces
 
+> The three situations above are **very** important. It is critical that you consider how a part fits into the larger assembly. This drives the entire dimension scheme.
+
 For simple parts, it may be sufficient to use linear or ordinate dimensions with a tolerance. The most common tolerances to use are either basic, symmetric, or limit. A basic tolerance references the symmetric tolerance specified in the title block.
 
 ![alt text](https://github.com/avafowler/avasure/raw/master/images/linear%20-%20basic.png "Linear basic dimension")
