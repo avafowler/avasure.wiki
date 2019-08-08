@@ -13,6 +13,7 @@ Find methods to all your answers here.
 # Modeling
 ## Add configuration/design table
 New parts created from AvaSure templates should already have a design table inserted. For updating the table see [Update design table](#Update-configurationdesign-table).
+The easiest way to add a design table is to use the macro found at `C:\AvaSure\Data\Macros\design_table.swp`. To manually add a table:
  * Click "Insert" > "Tables" > "Design Table...".
  * Choose "From file".
  * Browse to and select "C:\AvaSure\Data\Tables\design.xlsx".
