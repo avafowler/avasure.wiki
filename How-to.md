@@ -1,8 +1,8 @@
 Find methods to all your answers here.
 * [PDM](#PDM)
 * [Modeling](#Modeling)
-  * [Add configuration/design table](#Add-configuration/design-table)
-  * [Update configuration/design table](#Update-configuration/design-table)
+  * [Add configuration/design table](#Add-configurationdesign-table)
+  * [Update configuration/design table](#Update-configurationdesign-table)
   * Use a macro
   * Add a part reference
   * 
@@ -12,7 +12,7 @@ Find methods to all your answers here.
 # PDM
 # Modeling
 ## Add configuration/design table
-New parts created from AvaSure templates should already have a design table inserted. For updating the table see [Update design table](#Update-configuration/design-table).
+New parts created from AvaSure templates should already have a design table inserted. For updating the table see [Update design table](#Update-configurationdesign-table).
  * Click "Insert" > "Tables" > "Design Table...".
  * Choose "From file".
  * Browse to and select "C:\AvaSure\Data\Tables\design.xlsx".
