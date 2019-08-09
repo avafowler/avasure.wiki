@@ -211,7 +211,7 @@ The `Configuration name` is the part number if that is available. All configurat
 ## File Card
 | Setting | Option |
 | --- | --- |
-| `Part Number` | Part number |
+| `Part Number` | Part number or `---` |
 | `Revision` | Use part revision or for hardware use `-`. |
 | `Description` | Use all capital characters |
 | `Material` | Driven by part material in Feature Tree |
