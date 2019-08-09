@@ -199,12 +199,14 @@ In assemblies with a bill of material table, try using `Auto Balloon` or `Magnet
 # Parts
 ## Configurations
 Each configuration should have the following settings:
+
 | Setting | Option |
 | --- | --- |
 | `Configuration name` | `A-XXXXYY` or `---` |
 | `Description` | Same as `Configuration name` |
 | `Use in bill of materials` | Unchecked |
 | `Bill of Materials Options` | `Configuration Name` |
+
 The `Configuration name` is the part number if that is available. All configurations within a part should start with the same characters, e.g. `A-1234`. The series number is this plus `00`, e.g. `A-123400`. The last two numerals will denote the part number starting with `01` and go up from there, e.g. `A-123404`, `A-123409`, `A-123412`.
 ## File Card
 | Setting | Option |
@@ -214,7 +216,7 @@ The `Configuration name` is the part number if that is available. All configurat
 | `Description` | Use all capital characters |
 | `Material` | Driven by part material in Feature Tree |
 | `Weight` | Automatically calculated when material is set |
-| `Created By` | <First initial>. <Last name> |
+| `Created By` | `First initial`. `Last name` |
 | `Date` | YYYY-MM-DD |
 | `Project Name` | Use all capital characters. Optional |
 | `Project Number` | Use all capital characters. Optional |
