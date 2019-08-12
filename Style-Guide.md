@@ -205,16 +205,16 @@ Use this table to determine as a starting point for what configurations you may 
 
 | Part Type | Form | Blank | Cast | Mold | Cut | Extrude | Print | Machine | Fabricate | Finish | --- |
 | --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Purchased |  |  |  |  |  |  |  |  |  |  | X |
-| Thermoformed | X |  |  |  |  |  |  | X |  | X |  |
-| Sheet Metal |  | X<sup>†</sup> |  |  |  |  |  |  | X | X |  |
-| Die Cast |  |  | X |  |  |  |  | X |  | X |  |
-| Plastic Molded |  |  |  | X |  |  |  | X |  | X |  |
-| Die Cut |  | X |  |  | X |  |  |  |  | X |  |
-| Extruded |  |  |  |  |  | X |  | X |  | X |  |
-| Weldment |  |  |  |  |  |  |  |  | X | X |  |
-| Machined/Cnc |  |  |  |  |  |  |  | X |  | X |  |
-| Printed |  |  |  |  |  |  | X |  |  | X |  |
+| Purchased |  |  |  |  |  |  |  |  |  |  | ✔ |
+| Thermoformed | ✔ |  |  |  |  |  |  | ✔ |  | ✔ |  |
+| Sheet Metal |  | ✔<sup>†</sup> |  |  |  |  |  |  | ✔ | ✔ |  |
+| Die Cast |  |  | ✔ |  |  |  |  | ✔ |  | ✔ |  |
+| Plastic Molded |  |  |  | ✔ |  |  |  | ✔ |  | ✔ |  |
+| Die Cut |  | ✔ |  |  | ✔ |  |  |  |  | ✔ |  |
+| Extruded |  |  |  |  |  | ✔ |  | ✔ |  | ✔ |  |
+| Weldment |  |  |  |  |  |  |  |  | ✔ | ✔ |  |
+| Machined/Cnc |  |  |  |  |  |  |  | ✔ |  | ✔ |  |
+| Printed |  |  |  |  |  |  | ✔ |  |  | ✔ |  |
 
 <sup>†</sup>Hardware should be suppressed in this configuration (e.g. PEM standoffs, rivet nuts, etc.).
 ### Settings
