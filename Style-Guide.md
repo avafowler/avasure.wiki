@@ -204,10 +204,10 @@ In assemblies with a bill of material table, try using `Auto Balloon` or `Magnet
 Use this table to determine as a starting point for what configurations you may need for a part.
 
 | Part Type | Form | Blank | Cast | Mold | Cut | Extrude | Print | Machine | Fabricate | Finish | --- |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Purchased |  |  |  |  |  |  |  |  |  |  | X |
 | Thermoformed | X |  |  |  |  |  |  | X |  | X |  |
-| Sheet Metal |  | X |  |  |  |  |  |  | X | X |  |
+| Sheet Metal |  | X<sup>†</sup> |  |  |  |  |  |  | X | X |  |
 | Die Cast |  |  | X |  |  |  |  | X |  | X |  |
 | Plastic Molded |  |  |  | X |  |  |  | X |  | X |  |
 | Die Cut |  | X |  |  | X |  |  |  |  | X |  |
@@ -216,6 +216,7 @@ Use this table to determine as a starting point for what configurations you may 
 | Machined/Cnc |  |  |  |  |  |  |  | X |  | X |  |
 | Printed |  |  |  |  |  |  | X |  |  | X |  |
 
+<sup>†</sup>Hardware should be suppressed in this configuration (e.g. PEM standoffs, rivet nuts, etc.).
 ### Settings
 Each configuration should have the following settings:
 
