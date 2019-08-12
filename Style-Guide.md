@@ -21,7 +21,8 @@ The first step to keeping documents consistent is to use AvaSure templates. Make
 * [Parts](#parts)
   * [Configurations](#Configurations)
     * [Typical Configurations](#Typical-configurations)
-    * [Settings](#Settings)
+    * [Configuration Settings](#Configuration-Settings)
+    * [Typical Display States](#Typical-display-states)
   * [File Card](#File-Card)
 * [Assemblies](#assemblies)
 
@@ -217,7 +218,7 @@ Use this table to determine as a starting point for what configurations you may 
 | Printed |  |  |  |  |  |  | ✔ |  |  | ✔ |  |
 
 <sup>†</sup>Hardware should be suppressed in this configuration (e.g. PEM standoffs, rivet nuts, etc.).
-### Settings
+### Configuration Settings
 Each configuration should have the following settings:
 
 | Setting | Option |
@@ -228,6 +229,15 @@ Each configuration should have the following settings:
 | `Bill of Materials Options` | `Configuration Name` |
 
 The `Configuration name` is the part number if that is available. All configurations within a part should start with the same characters, e.g. `A-1234`. The series number is this plus `00`, e.g. `A-123400`. The last two numerals will denote the part number starting with `01` and go up from there, e.g. `A-123404`, `A-123409`, `A-123412`.
+### Typical Display States
+For a given configuration type, these are the corresponding display states to add.
+
+| Display State | Form | Blank | Cast | Mold | Cut | Extrude | Print | Machine | Fabricate | Finish | --- |
+| --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Surface Quality | ✔ |  | ✔ | ✔ |  | ✔ | ✔ | ✔ |  | ✔ |  |
+| Tool Surface | ✔ |  | ✔ | ✔ |  |  |  |  |  |  |  |
+| Surface Finish |  |  |  |  |  |  |  |  |  | ✔ |  |
+| Hardware Hidden |  |  |  |  |  |  |  |  | ✔ | ✔ |  |
 ## File Card
 | Setting | Option |
 | --- | --- |
