@@ -204,18 +204,18 @@ In assemblies with a bill of material table, try using `Auto Balloon` or `Magnet
 ### Typical Configurations
 Use this table to determine as a starting point for what configurations you may need for a part.
 
-| Part Type | Form | Blank | Cast | Mold | Cut | Extrude | Print | Machine | Fabricate | Finish | --- |
-| --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Purchased |  |  |  |  |  |  |  |  |  |  | ✔ |
-| Thermoformed | ✔ |  |  |  |  |  |  | ✔ |  | ✔ |  |
-| Sheet Metal |  | ✔<sup>†</sup> |  |  |  |  |  |  | ✔ | ✔ |  |
-| Die Cast |  |  | ✔ |  |  |  |  | ✔ |  | ✔ |  |
-| Plastic Molded |  |  |  | ✔ |  |  |  | ✔ |  | ✔ |  |
-| Die Cut |  | ✔ |  |  | ✔ |  |  |  |  | ✔ |  |
-| Extruded |  |  |  |  |  | ✔ |  | ✔ |  | ✔ |  |
-| Weldment |  |  |  |  |  |  |  |  | ✔ | ✔ |  |
-| Machined/Cnc |  |  |  |  |  |  |  | ✔ |  | ✔ |  |
-| Printed |  |  |  |  |  |  | ✔ |  |  | ✔ |  |
+| Part Type | Form | Blank | Cast | Mold | Cut | Extrude | Print | Machine | Fabricate | Weld | Finish | --- |
+| --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Purchased |  |  |  |  |  |  |  |  |  |  |  | ✔ |
+| Thermoformed | ✔ |  |  |  |  |  |  | ✔ |  |  | ✔ |  |
+| Sheet Metal |  | ✔<sup>†</sup> |  |  |  |  |  |  | ✔ |  | ✔ |  |
+| Die Cast |  |  | ✔ |  |  |  |  | ✔ |  |  | ✔ |  |
+| Plastic Molded |  |  |  | ✔ |  |  |  | ✔ |  |  | ✔ |  |
+| Die Cut |  | ✔ |  |  | ✔ |  |  |  |  |  | ✔ |  |
+| Extruded |  |  |  |  |  | ✔ |  | ✔ |  |  | ✔ |  |
+| Weldment |  |  |  |  |  |  |  |  | ✔ | ✔ | ✔ |  |
+| Machined/CNC |  |  |  |  |  |  |  | ✔ |  |  | ✔ |  |
+| Printed |  |  |  |  |  |  | ✔ |  |  |  | ✔ |  |
 
 <sup>†</sup>Hardware should be suppressed in this configuration (e.g. PEM standoffs, rivet nuts, etc.).
 ### Configuration Settings
@@ -232,12 +232,12 @@ The `Configuration name` is the part number if that is available. All configurat
 ### Typical Display States
 For a given configuration type, these are the corresponding display states to add.
 
-| Display State | Form | Blank | Cast | Mold | Cut | Extrude | Print | Machine | Fabricate | Finish | --- |
-| --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Surface Quality | ✔ |  | ✔ | ✔ |  | ✔ | ✔ | ✔ |  | ✔ |  |
-| Tool Surface | ✔ |  | ✔ | ✔ |  |  |  |  |  |  |  |
-| Surface Finish |  |  |  |  |  |  |  |  |  | ✔ |  |
-| Hardware Hidden |  |  |  |  |  |  |  |  | ✔ | ✔ |  |
+| Display State | Form | Blank | Cast | Mold | Cut | Extrude | Print | Machine | Fabricate | Weld | Finish | --- |
+| --- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Surface Quality | ✔ |  | ✔ | ✔ |  | ✔ | ✔ | ✔ |  |  | ✔ |  |
+| Tool Surface | ✔ |  | ✔ | ✔ |  |  |  |  |  |  |  |  |
+| Surface Finish |  |  |  |  |  |  |  |  |  |  | ✔ |  |
+| Hardware Hidden |  |  |  |  |  |  |  |  | ✔ | ✔ | ✔ |  |
 ## File Card
 | Setting | Option |
 | --- | --- |
