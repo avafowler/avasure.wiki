@@ -19,14 +19,15 @@ Find methods to all your answers here.
  * Change all revisions to next major revision.
  * Save and check in model.
  * Approve model major revision.
- * For each model configuration, save a file <config name>_r<revision>.STEP.
+ * For each model configuration, save a file `<config name>_r<revision>.STEP`.
  * Open drawing and allow design table to update.
  * Save drawing to update references.
  * Check in drawing.
  * Approve drawing major revision. Comment note should be "PRODUCTION RELEASE".
- * Save drawing as <series number>.PDF.
- * If part is sheet metal, also save drawing as <series number>.DXF.
- * Upload any neutral file types to dropbox and notify internal and external vendors.
+ * Save drawing as `<series number>.PDF`.
+ * If part is sheet metal, also save drawing as `<series number>.DXF`.
+ * Upload any neutral file types to Dropbox and notify internal and external vendors.
+> Any edits other than the above instructions are forbidden at this point. Major revisions must match the most recent minor revision in all aspects except for the revision numbers.
 # Modeling
 ## Add configuration/design table
 The easiest way to add a design table is to use the macro found at `C:\AvaSure\Data\Macros\design_table.swp`. To manually add a table:
