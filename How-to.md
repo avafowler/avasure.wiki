@@ -21,7 +21,7 @@ Find methods to all your answers here.
  * Save and check in model.
 > Comment note should look like "UPDATED DESIGN TABLE REVISIONS".
  * Approve model major revision.
-> Comment note should look like "PRODUCTION RELEASE".
+> Comment note **must** be "PRODUCTION RELEASE".
  * For each model configuration, save a neutral file `<part number>_R<revision number>.STEP`.
  * Open drawing and allow design table to update.
  * Save drawing to update references then check in.
