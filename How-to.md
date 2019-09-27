@@ -12,7 +12,7 @@ Find methods to all your answers here.
 
 # PDM
 ## Production release process
- * request major revision for both model and drawing.
+ * Request major revision for both model and drawing.
  * Check out both model and drawing.
  * Open model.
  * Edit design table.
