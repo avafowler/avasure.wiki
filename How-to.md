@@ -12,14 +12,16 @@ Find methods to all your answers here.
 
 # PDM
 ## Production release process
+> Any edits other than the below instructions are forbidden at this point. Major revisions must match the most recent minor revision in all aspects except for the revision numbers.
  * Request major revision for both model and drawing.
  * Check out both model and drawing.
  * Open model.
+> For models that use both a part and assembly, like some sheet metal parts, go through approval for the part first then the assembly. This leave the assembly referencing the latest version of the part.
  * Edit design table.
  * Change all revisions to next major revision.
  * Save and check in model.
  * Approve model major revision.
- * For each model configuration, save a file `<config name>_r<revision>.STEP`.
+ * For each model configuration, save a file `<part number>_R<revision number>.STEP`.
  * Open drawing and allow design table to update.
  * Save drawing to update references.
  * Check in drawing.
@@ -27,7 +29,6 @@ Find methods to all your answers here.
  * Save drawing as `<series number>.PDF`.
  * If part is sheet metal, also save drawing as `<series number>.DXF`.
  * Upload any neutral file types to Dropbox and notify internal and external vendors.
-> Any edits other than the above instructions are forbidden at this point. Major revisions must match the most recent minor revision in all aspects except for the revision numbers.
 # Modeling
 ## Add configuration/design table
 The easiest way to add a design table is to use the macro found at `C:\AvaSure\Data\Macros\design_table.swp`. To manually add a table:
