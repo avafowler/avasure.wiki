@@ -12,7 +12,7 @@ Find methods to all your answers here.
 
 # PDM
 ## Production release process
-> Any edits other than the below instructions are forbidden at this point. Major revisions must match the most recent minor revision in all aspects except for the revision numbers.
+Any edits other than the below instructions are forbidden at this point. Major revisions must match the most recent minor revision in all aspects except for the revision numbers.
  * Request major revision for both model and drawing.
  * Check out both model and drawing.
  * Open model.
