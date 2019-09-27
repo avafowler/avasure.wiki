@@ -16,7 +16,7 @@ Any edits other than the below instructions are forbidden at this point. Major r
  * Request major revision for both model and drawing.
  * Check out both model and drawing.
  * Open model.
-> For models that use both a part and assembly, like some sheet metal parts, go through approval for the part first then the assembly. This leave the assembly referencing the latest version of the part.
+> For models that use both a part and assembly, like some sheet metal parts, go through approval for the part first then the assembly. This leaves the assembly referencing the latest version of the part.
  * Edit design table and change all revisions to next major revision.
  * Save and check in model.
 > Comment note should look like "UPDATED DESIGN TABLE REVISIONS".
