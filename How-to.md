@@ -17,15 +17,17 @@ Find methods to all your answers here.
  * Check out both model and drawing.
  * Open model.
 > For models that use both a part and assembly, like some sheet metal parts, go through approval for the part first then the assembly. This leave the assembly referencing the latest version of the part.
- * Edit design table.
- * Change all revisions to next major revision.
+ * Edit design table and change all revisions to next major revision.
  * Save and check in model.
+> Comment note should look like "UPDATED DESIGN TABLE REVISIONS".
  * Approve model major revision.
- * For each model configuration, save a file `<part number>_R<revision number>.STEP`.
+> Comment note should look like "PRODUCTION RELEASE".
+ * For each model configuration, save a neutral file `<part number>_R<revision number>.STEP`.
  * Open drawing and allow design table to update.
- * Save drawing to update references.
- * Check in drawing.
- * Approve drawing major revision. Comment note should be "PRODUCTION RELEASE".
+ * Save drawing to update references then check in.
+> Comment note should look like "UPDATED REFERENCES".
+ * Approve drawing major revision.
+> Comment note **must** be "PRODUCTION RELEASE".
  * Save drawing as `<series number>.PDF`.
  * If part is sheet metal, also save drawing as `<series number>.DXF`.
  * Upload any neutral file types to Dropbox and notify internal and external vendors.
