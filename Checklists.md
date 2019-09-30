@@ -32,6 +32,7 @@ Checklists to help you submit approval ready documents.
 - [ ] Use builtin tools for dim tolerance, don't manually fudge
 - [ ] View labels and notes use default text format
 - [ ] Notes use builtin numbering, not manual
+- [ ] ECO property filled out if applicable
 ## Parts
 ## Assemblies
 # Process
