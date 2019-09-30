@@ -42,6 +42,9 @@ Checklists to help you submit approval ready documents.
 - [ ] Material and thickness linked for each configuration
 - [ ] Sketches and reference geometry hidden
 - [ ] Doing a full rebuild does not break model (ctrl+q)
+- [ ] Only have inserted parts that are needed, all unneeded inserted parts are removed
+- [ ] Inserted parts have a corresponding Body Move feature
+- [ ] Vestigial features are deleted
 ## Assemblies
 - [ ] File card filled out
 - [ ] Design table updated
