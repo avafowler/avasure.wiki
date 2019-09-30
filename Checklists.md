@@ -34,6 +34,23 @@ Checklists to help you submit approval ready documents.
 - [ ] Notes use builtin numbering, not manual
 - [ ] ECO property filled out if applicable
 ## Parts
+- [ ] File card filled out
+- [ ] Configurations added for each process
+- [ ] Display states added and correct
+- [ ] Design table updated
+- [ ] Material specified
+- [ ] Material and thickness linked for each configuration
+- [ ] Sketches and reference geometry hidden
+- [ ] Doing a full rebuild does not break model (ctrl+q)
 ## Assemblies
+- [ ] File card filled out
+- [ ] Design table updated
+- [ ] Configurations added. Matched up to part configurations if needed
+- [ ] Display states added and correct
+- [ ] Properties connected back to part (material)
+- [ ] Thickness manually added for sheet metal pem assemblies
+- [ ] Sketches and reference geometry hidden
+- [ ] Parts are fully defined but not fixed
+- [ ] Doing a full rebuild does not break model (ctrl+q)
 # Process
 ## State change
