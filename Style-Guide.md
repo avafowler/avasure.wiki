@@ -18,7 +18,8 @@ The first step to keeping documents consistent is to use AvaSure templates. Make
   * [Tolerances](#tolerances)
   * [Notes](#notes)
   * [Balloons](#balloons)
-* [Parts](#parts)
+* [Parts](#Parts)
+  * [Modeling](#Modeling)
   * [Configurations](#Configurations)
     * [Typical Configurations](#Typical-configurations)
     * [Configuration Settings](#Configuration-Settings)
@@ -200,6 +201,36 @@ For item number callouts use a circular balloon sized .167" with a straight lead
 In assemblies with a bill of material table, try using `Auto Balloon` or `Magnetic Line` to space the balloons evenly.
 
 # Parts
+## Modeling
+**This section needs editing**
+ * Model parts and assemblies oriented how they will be in the final assembly.
+ * Fully define all mates, use locked rotation when needed.
+ * Fully define all sketches.
+ * Remove unused features.
+ * No fixed parts/assemblies.
+ * Part names simply part number only (A-xxxxxx).
+ * Part descriptions use spaces, not underscores.
+ * Minimize features without constraining design. More features is more SW rebuild time.
+ * Model features in order of base geometry.
+ * Model the smallest amount of symmetry possible, mirror and pattern the body once you have modeled the section.
+ * Use the hole feature for hole groups that use the same fastener/pem/component. Use pattern driven component pattern in the assembly to match components to pattern.
+ * Complicated features to bottom of featuremanager?
+ * Name important/critical features and sketches.
+ * Model about origin.
+ * Use symmetry lines and symmetry features in sketches when possible.
+ * Fasteners get mate references.
+ * Cosmetic fillets and chamfers are the last features added.
+ * Use fillet features, not sketched fillets.
+ * Use logical sketch relations over dimensions when possible.
+ * Relations > dimensions in sketches.
+ * Use fillet feature, don't put fillets in sketches.
+ * Use pattern feature, don't put patterns in sketches.
+ * Avoid giving a sketch multiple children, do one sketch per feature.
+ * Finish part with one body. Delete any extra working solids or surfaces.
+ * If you import part into part, add a delete body feature to only keep important bodies.
+ * Consider if you need keep body or delete body.
+ * 1 Part = 1 body.
+ * Don't locate body for imported part unless necessary. Origins match up by default. Use body move feature otherwise.
 ## Configurations
 ### Typical Configurations
 Use this table to determine as a starting point for what configurations you may need for a part.
