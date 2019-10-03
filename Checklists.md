@@ -2,6 +2,10 @@ Checklists to help you submit approval ready documents.
 * [Documents](#Documents)
   * [Drawings](#Drawings)
   * [Parts](#Parts)
+    * [Screws](#Screws)
+    * [PEM hardware](#PEM-hardware)
+    * [General hardware](#General-hardware)
+    * [Common components](#Common-components)
   * [Assemblies](#Assemblies)
 * [Process](#Process)
   * [State change](#State-change)
@@ -45,6 +49,15 @@ Checklists to help you submit approval ready documents.
 - [ ] Only have inserted parts that are needed, all unneeded inserted parts are removed
 - [ ] Inserted parts have a corresponding Body Move feature
 - [ ] Vestigial features are deleted
+### Screws
+- [ ] Run lighting macro
+- [ ] Run update document properties macro
+- [ ] Run set tessellation quality macro
+- [ ] Run screw check macro
+- [ ] Resolve issues that the macros identified
+### PEM hardware
+### General hardware
+### Common components
 ## Assemblies
 - [ ] File card filled out
 - [ ] Design table updated
