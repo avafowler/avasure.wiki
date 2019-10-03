@@ -4,9 +4,8 @@ Find methods to all your answers here.
 * [Modeling](#Modeling)
   * [Add configuration/design table](#Add-configurationdesign-table)
   * [Update configuration/design table](#Update-configurationdesign-table)
-  * Use a macro
-  * Add a part reference
-  * 
+  * [Use a macro](#Use-a-macro)
+  * [Add a part reference](#Add-a-part-reference)
 * [Excel](#Excel)
 * [Macros](#Macros)
 
