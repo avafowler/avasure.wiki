@@ -12,9 +12,9 @@ Checklists to help you submit approval ready documents.
   * [blank](#blank)
 # Documents
 ## Drawings
-- [ ] Sheet format
+- [ ] Sheet format is latest
 - [ ] Note location
-- [ ] Note properties
+- [ ] Note formatting
 - [ ] Design table location
 - [ ] Document properties
 - [ ] Section/aux/detail line type and thickness
@@ -37,6 +37,7 @@ Checklists to help you submit approval ready documents.
 - [ ] View labels and notes use default text format
 - [ ] Notes use builtin numbering, not manual
 - [ ] ECO property filled out if applicable
+- [ ] Don't use drawing sketch points to make dimensions
 ## Parts
 - [ ] File card filled out
 - [ ] Configurations added for each process
