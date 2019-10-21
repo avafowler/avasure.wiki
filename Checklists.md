@@ -38,6 +38,7 @@ Checklists to help you submit approval ready documents.
 - [ ] Notes use builtin numbering, not manual
 - [ ] ECO property filled out if applicable
 - [ ] Don't use drawing sketch points to make dimensions
+- [ ] Dimensions do not have a manual `2X` or similar. Only time that is used is when feature patterns automatically create it
 ## Parts
 - [ ] File card filled out
 - [ ] Configurations added for each process
