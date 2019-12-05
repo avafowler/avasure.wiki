@@ -51,6 +51,7 @@ Checklists to help you submit approval ready documents.
 - [ ] Only have inserted parts that are needed, all unneeded inserted parts are removed
 - [ ] Inserted parts have a corresponding Body Move feature
 - [ ] Vestigial features are deleted
+- [ ] All referenced parts are checked in (inserted parts, decals, etc.)
 ### Screws
 - [ ] Run lighting macro
 - [ ] Run update document properties macro
