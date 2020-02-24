@@ -1,6 +1,7 @@
 Find methods to all your answers here.
 * [PDM](#PDM)
   * [Production release process](#Production-release-process)
+  * [Export BOM](#Export-BOM)
 * [Modeling](#Modeling)
   * [Add configuration/design table](#Add-configurationdesign-table)
   * [Update configuration/design table](#Update-configurationdesign-table)
@@ -30,6 +31,8 @@ Any edits other than the below instructions are forbidden during a major revisio
  * Save drawing as `<series number>.PDF`.
  * If part is sheet metal, also save drawing as `<series number>.DXF`.
  * Upload any neutral file types to Dropbox and notify internal and external vendors.
+## Export BOM
+ * 
 # Modeling
 ## Add configuration/design table
 The easiest way to add a design table is to use the macro found at `C:\AvaSure\Data\Macros\design_table.swp`. To manually add a table:
