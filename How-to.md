@@ -37,6 +37,7 @@ Any edits other than the below instructions are forbidden during a major revisio
  * Click on the `Bill of Materials` tab.
  * Select the relevant assembly version.
 > Typically you should only selected released versions, these will have a red check next to them (e.g. 3.0, 2.5, 0.2).  
+>
 > Versions that have a description starting with the word `HOTFIX` should be identical to the most recent released version and should be used.
  * Select the configuration you are interested in.
  * Click the `Open as a CSV file` icon.
