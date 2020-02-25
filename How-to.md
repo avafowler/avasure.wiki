@@ -40,7 +40,7 @@ Any edits other than the below instructions are forbidden during a major revisio
 >
 > Versions that have a description starting with the word `HOTFIX` should be identical to the most recent released version and should be used.
  * Select the configuration you are interested in.
- * Click the `Save as...` icon.
+ * Click the `Save` icon ➡ `Save as...`.
  * Change `Save as type` to `CSV`.
  * Save to a directory, preferably outside the PDM vault.
  * Click `Yes` when asked `Would you like to create a Level column in the CSV file?`
