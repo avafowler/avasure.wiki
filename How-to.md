@@ -32,7 +32,31 @@ Any edits other than the below instructions are forbidden during a major revisio
  * If part is sheet metal, also save drawing as `<series number>.DXF`.
  * Upload any neutral file types to Dropbox and notify internal and external vendors.
 ## Export BOM
- * 
+ * Using Windows Explorer, navigate to PDM vault directory containing assembly.
+ * Select assembly.
+ * Click on the `Bill of Materials` tab.
+ * Select the relevant assembly version.
+> Typically you should only selected released versions, these will have a red check next to them (e.g. 3.0, 2.5, 0.2).
+> Versions that have a description starting with the word `HOTFIX` should be identical to the most recent released version and should be used.
+ * Select the configuration you are interested in.
+ * Click the `Open as a CSV file` icon.
+ * Click `Yes` when asked `Would you like to create a Level column in the CSV file?`
+ * Save to a directory, preferrably outside the PDM vault.
+ * Right click on the CSV file and open with Notepad++ or another text editor that has regex pattern replacement.
+ * In Notepad++, press `Ctrl+H`.
+ * `Find what` ➡ `[^,"]\K(")(?!".*",)(?=.*",)`.
+ * `Replace with` ➡ `""`.
+ * `Search Mode` ➡ `Regular expression`.
+ * Click `Replace All`.
+ * Save and close CSV file.
+ * In Excel, press `Ctrl+O`.
+ * Change the file type to `All Files` or `Text Files` and select your CSV file.
+ * `Original data type` ➡ `Delimited`.
+ * Check `My data has headers.`
+ * `Next`.
+ * For the `Delimiters` options, only check `Comma`.
+ * `Next`.
+ * Set the `Column data format` for the `Level` and `Revision` columns to `Text`.
 # Modeling
 ## Add configuration/design table
 The easiest way to add a design table is to use the macro found at `C:\AvaSure\Data\Macros\design_table.swp`. To manually add a table:
