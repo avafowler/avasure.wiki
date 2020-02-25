@@ -41,7 +41,7 @@ Any edits other than the below instructions are forbidden during a major revisio
  * Select the configuration you are interested in.
  * Click the `Open as a CSV file` icon.
  * Click `Yes` when asked `Would you like to create a Level column in the CSV file?`
- * Save to a directory, preferrably outside the PDM vault.
+ * Save to a directory, preferably outside the PDM vault.
  * Right click on the CSV file and open with Notepad++ or another text editor that has regex pattern replacement.
  * In Notepad++, press `Ctrl+H`.
  * `Find what` ➡ `[^,"]\K(")(?!".*",)(?=.*",)`.
