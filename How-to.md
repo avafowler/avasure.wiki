@@ -40,9 +40,10 @@ Any edits other than the below instructions are forbidden during a major revisio
 >
 > Versions that have a description starting with the word `HOTFIX` should be identical to the most recent released version and should be used.
  * Select the configuration you are interested in.
- * Click the `Open as a CSV file` icon.
- * Click `Yes` when asked `Would you like to create a Level column in the CSV file?`
+ * Click the `Save as...` icon.
+ * Change `Save as type` to `CSV`.
  * Save to a directory, preferably outside the PDM vault.
+ * Click `Yes` when asked `Would you like to create a Level column in the CSV file?`
  * Right click on the CSV file and open with Notepad++ or another text editor that has regex pattern replacement.
  * In Notepad++, press `Ctrl+H`.
  * `Find what` ➡ `[^,"]\K(")(?!".*",)(?=.*",)`.
