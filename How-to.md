@@ -60,6 +60,7 @@ Any edits other than the below instructions are forbidden during a major revisio
  * For the `Delimiters` options, only check `Comma`.
  * `Next`.
  * Set the `Column data format` for the `Level` and `Revision` columns to `Text`.
+ * `Finish`.
 # Modeling
 ## Add configuration/design table
 The easiest way to add a design table is to use the macro found at `C:\AvaSure\Data\Macros\design_table.swp`. To manually add a table:
