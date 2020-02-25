@@ -45,6 +45,7 @@ Any edits other than the below instructions are forbidden during a major revisio
  * Right click on the CSV file and open with Notepad++ or another text editor that has regex pattern replacement.
  * In Notepad++, press `Ctrl+H`.
  * `Find what` ➡ `[^,"]\K(")(?!".*",)(?=.*",)`.
+> Make sure you do not select the period at the end of the above line.
  * `Replace with` ➡ `""`.
  * `Search Mode` ➡ `Regular expression`.
  * Click `Replace All`.
