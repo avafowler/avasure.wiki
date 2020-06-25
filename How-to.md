@@ -9,6 +9,7 @@ Find methods to all your answers here.
   * [Add a part reference](#Add-a-part-reference)
 * [Drawing](#Drawing)
   * [Insert a revision table](#Insert-a-revision-table)
+  * [Insert a design table](#Insert-a-design-table)
 * [Excel](#Excel)
 * [Macros](#Macros)
 
@@ -95,6 +96,11 @@ The easiest way to add a design table is to use the macro found at `C:\AvaSure\D
  * Check `Attach to anchor point`.
  * Set the inner and outer border to `0.0071in`.
  * Check `All uppercase`.
- * Click the green `OK` checkmark.
+ * Click the green `OK` check mark.
+## Insert a design table
+ * Right click a main view in the drawing ➡ `Tables` ➡ `Design Table...`.
+> Choose a view that will not be deleted. If the view is removed the design table will stop updating.
+ * Click and drag the table to the upper left corner of the drawing.
+> You can also use the macro found here `C:\AvaSure\Data\Macros\move_design_table.swp`. Select the design table then run the macro for exact placement.
 # Excel
 # Macros
