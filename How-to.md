@@ -97,6 +97,7 @@ The easiest way to add a design table is to use the macro found at `C:\AvaSure\D
  * Set the inner and outer border to `0.0071in`.
  * Check `All uppercase`.
  * Click the green `OK` check mark.
+> The revision table is updated automatically by the PDM system. Do not make any manual edits to it. If it has been edited, delete it and reinsert the table.
 ## Insert a design table
  * Right click a main view in the drawing ➡ `Tables` ➡ `Design Table...`.
 > Choose a view that will not be deleted. If the view is removed the design table will stop updating.
