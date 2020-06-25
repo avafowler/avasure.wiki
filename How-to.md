@@ -7,6 +7,8 @@ Find methods to all your answers here.
   * [Update configuration/design table](#Update-configurationdesign-table)
   * [Use a macro](#Use-a-macro)
   * [Add a part reference](#Add-a-part-reference)
+* [Drawing](#Drawing)
+  * [Insert a revision table](#Insert-a-revision-table)
 * [Excel](#Excel)
 * [Macros](#Macros)
 
@@ -85,5 +87,14 @@ The easiest way to add a design table is to use the macro found at `C:\AvaSure\D
  * Click the green check.
 ## Use a macro
 ## Add a part reference
+# Drawing
+## Insert a revision table
+ * In top toolbar click `Insert` ➡ `Tables` ➡ `General Table...`.
+ * Click the table template browse button, it looks like a star.
+ * Use the file `C:\AvaSure\Data\Tables\revisions.sldtbt`.
+ * Check `Attach to anchor point`.
+ * Set the inner and outer border to `0.0071in`.
+ * Check `All uppercase`.
+ * Click the green `OK` checkmark.
 # Excel
 # Macros
